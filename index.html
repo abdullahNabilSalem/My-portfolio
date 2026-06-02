@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Nabil Salem | Software Developer Portfolio</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Portfolio of Abdullah Nabil Salem, a professional Software Developer based in Aden, Yemen. Specializing in ERP systems, desktop applications, APIs, and AI integrations. Founder of ProTech.">
+    <meta name="keywords"
+        content="Abdullah Nabil Salem, Software Developer, ProTech, Aden, Yemen, C#, PHP, Laravel, SQL Server, Python, ERP Systems, Web Development, Desktop Applications, Systems Analyst">
+    <meta name="author" content="Abdullah Nabil Salem">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Abdullah Nabil Salem | Software Developer Portfolio">
+    <meta property="og:description"
+        content="Explore professional software engineering solutions, business ERPs, and desktop applications built by Abdullah Nabil Salem, Founder of ProTech.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="logo-nav">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">A.Nabil</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+                    <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Skills</a></li>
+                    <li><a href="#experience" class="nav-link" data-i18n="nav_experience">Experience</a></li>
+                    <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Projects</a></li>
+                    <li><a href="#certificates" class="nav-link" data-i18n="nav_certificates">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+                <div class="mobile-cv-container">
+                    <a href="cv/MeCv.pdf" class="btn btn-primary btn-mobile-menu-cv" download id="download-cv-mobile">
+                        <span class="btn-text" data-i18n="nav_cv_btn">Download CV</span>
+                        <i class="fa-solid fa-download btn-icon"></i>
+                    </a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Language Toggle Button -->
+                <button class="btn-lang-toggle" id="lang-toggle-btn" aria-label="Switch Language">
+                    <i class="fa-solid fa-globe"></i>
+                    <span class="lang-text">العربية</span>
+                </button>
+
+                <a href="cv/MeCv.pdf" class="btn btn-secondary btn-nav-cv" download id="download-cv-nav">
+                    <span class="btn-text" data-i18n="nav_cv_btn">Download CV</span>
+                    <i class="fa-solid fa-download btn-icon"></i>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content reveal-left">
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span class="status-text" data-i18n="hero_status_text">Available for Projects & Developer
+                            Roles</span>
+                    </div>
+
+                    <h1 class="hero-title" data-i18n="hero_title">
+                        Building Robust <br>
+                        <span class="text-accent">Software Solutions</span> <br>
+                        For Real Businesses
+                    </h1>
+
+                    <p class="hero-description" data-i18n="hero_description">
+                        I am <strong class="text-white">Abdullah Nabil Salem</strong>, a Software Developer and
+                        Information Systems Student based in Aden, Yemen. I specialize in building high-performance
+                        desktop software, complete ERP systems, secure RESTful APIs, and intelligent AI integrations.
+                    </p>
+
+                    <div class="hero-meta-tags">
+                        <span class="hero-meta-tag"><i class="fa-solid fa-laptop-code text-accent"></i> <span
+                                data-i18n="hero_meta_desktop_web">Desktop & Web</span></span>
+                        <span class="hero-meta-tag"><i class="fa-solid fa-layer-group text-accent"></i> <span
+                                data-i18n="hero_meta_erp_specialist">ERP Specialist</span></span>
+                        <span class="hero-meta-tag"><i class="fa-solid fa-brain text-accent"></i> <span
+                                data-i18n="hero_meta_ai_enthusiast">AI Enthusiast</span></span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary" id="hero-contact-btn">
+                            <span class="btn-text" data-i18n="hero_contact_btn">Get in Touch</span>
+                            <i class="fa-solid fa-arrow-right btn-icon"></i>
+                        </a>
+                        <a href="#projects" class="btn btn-outline" id="hero-projects-btn">
+                            <span class="btn-text" data-i18n="hero_projects_btn">View Projects</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span class="socials-label" data-i18n="hero_connect_label">Connect:</span>
+                        <a href="https://github.com/abdullahNabilSalem" target="_blank" class="social-icon-link"
+                            aria-label="GitHub Profile" id="hero-github-link">
+                            <svg class="svg-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdullah-nabil-salem-94a9a5372/" target="_blank"
+                            class="social-icon-link" aria-label="LinkedIn Profile" id="hero-linkedin-link">
+                            <svg class="svg-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-right">
+                    <div class="hero-identity-row-mobile">
+                        <div class="image-wrapper">
+                            <div class="image-glow-ring"></div>
+                            <img src="image/profileImage.jpeg" alt="Abdullah Nabil Salem" class="hero-profile-image">
+                        </div>
+                        <div class="hero-mobile-details">
+                            <a href="cv/MeCv.pdf" class="btn btn-primary btn-hero-cv-mobile" download
+                                id="download-cv-hero-mobile">
+                                <span class="btn-text" data-i18n="nav_cv_btn">Download CV</span>
+                                <i class="fa-solid fa-download btn-icon"></i>
+                            </a>
+                            <div class="hero-socials-mobile">
+                                <a href="https://github.com/abdullahNabilSalem" target="_blank" class="social-icon-link"
+                                    aria-label="GitHub Profile">
+                                    <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16"
+                                        stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                        </path>
+                                    </svg>
+                                </a>
+                                <a href="https://www.linkedin.com/in/abdullah-nabil-salem-94a9a5372/" target="_blank"
+                                    class="social-icon-link" aria-label="LinkedIn Profile">
+                                    <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16"
+                                        stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                        </path>
+                                        <rect x="2" y="9" width="4" height="12"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tech-stack-float">
+                        <div class="float-item float-1"><i class="fa-brands fa-laravel"></i></div>
+                        <div class="float-item float-2"><i class="fa-solid fa-database"></i></div>
+                        <div class="float-item float-3">C#</div>
+                        <div class="float-item float-4"><i class="fa-brands fa-python"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-subtitle" data-i18n="about_subtitle_top">Who I Am</span>
+                    <h2 class="section-title" data-i18n="about_title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info reveal-left">
+                        <h3 class="about-subtitle" data-i18n="about_main_subtitle">Founder of <span
+                                class="text-accent">ProTech</span> & Systems Analyst</h3>
+                        <p class="about-para" data-i18n="about_p1">
+                            I am a Software Developer and Information Systems student driven by a passion for software
+                            engineering, system analysis, business automation, and artificial intelligence. My
+                            development approach is grounded in the principles of writing clean, maintainable, and
+                            robust code using SOLID design principles and structural OOP patterns.
+                        </p>
+                        <p class="about-para" data-i18n="about_p2">
+                            Recognizing the need for custom business systems, I founded <strong>ProTech</strong>—a
+                            software development initiative dedicated to designing and delivering custom enterprise
+                            systems, technical support suites, and administrative platforms. I bridge the gap between
+                            complex business requirements and reliable, scalable technical solutions.
+                        </p>
+
+                        <div class="personal-details-grid">
+                            <div class="detail-item">
+                                <span class="detail-label" data-i18n="detail_name_label">Name:</span>
+                                <span class="detail-value" data-i18n="detail_name_val">Abdullah Nabil Salem</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label" data-i18n="detail_loc_label">Location:</span>
+                                <span class="detail-value" data-i18n="detail_loc_val">Aden, Yemen</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label" data-i18n="detail_email_label">Email:</span>
+                                <span class="detail-value"><a href="mailto:abdullahnabil7800@gmail.com"
+                                        class="hover-underline">abdullahnabil7800@gmail.com</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label" data-i18n="detail_phone_label">Phone:</span>
+                                <span class="detail-value"><a href="tel:+967780045468" class="hover-underline">+967
+                                        780045468</a></span>
+                            </div>
+                        </div>
+                        <div class="about-action">
+                            <a href="cv/MeCv.pdf" class="btn btn-primary btn-about-cv" download id="download-cv-about">
+                                <span class="btn-text" data-i18n="nav_cv_btn">Download CV</span>
+                                <i class="fa-solid fa-download btn-icon"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="about-cards-container reveal-right">
+                        <div class="about-stat-card">
+                            <div class="card-icon-box">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="16" y="16" width="6" height="6" rx="1"></rect>
+                                    <rect x="2" y="16" width="6" height="6" rx="1"></rect>
+                                    <rect x="9" y="2" width="6" height="6" rx="1"></rect>
+                                    <path d="M12 8v4M5 12h14v4"></path>
+                                </svg>
+                            </div>
+                            <h4 class="card-title" data-i18n="about_card1_title">ProTech Initiative</h4>
+                            <p class="card-description" data-i18n="about_card1_desc">Founder of ProTech, delivering
+                                tailored ERP systems and desktop software for commercial enterprises and organizations.
+                            </p>
+                        </div>
+
+                        <div class="about-stat-card">
+                            <div class="card-icon-box">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <path
+                                        d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <h4 class="card-title" data-i18n="about_card2_title">System Analysis</h4>
+                            <p class="card-description" data-i18n="about_card2_desc">Specialized in software
+                                architecture, entity relational database models, and structured business flow diagrams.
+                            </p>
+                        </div>
+
+                        <div class="about-stat-card">
+                            <div class="card-icon-box">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                                    <circle cx="12" cy="5" r="2"></circle>
+                                    <path d="M12 7v4M8 16h8M6 16v.01M18 16v.01"></path>
+                                </svg>
+                            </div>
+                            <h4 class="card-title" data-i18n="about_card3_title">AI Road Safety</h4>
+                            <p class="card-description" data-i18n="about_card3_desc">Created computer-vision systems for
+                                driver safety, gaining local media coverage and television recognition.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section id-offset" id="skills">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-subtitle" data-i18n="skills_subtitle">My Toolbox</span>
+                    <h2 class="section-title" data-i18n="skills_title">Technical Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-category-card reveal-up">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-code skill-category-icon"></i>
+                            <h3 data-i18n="skills_cat_lang">Languages</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">C#</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">PHP</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">JavaScript</span><span class="skill-badge bg-gray"
+                                    data-i18n="badge_intermediate">Intermediate</span></li>
+                            <li><span class="skill-name">Python</span><span class="skill-badge bg-gray"
+                                    data-i18n="badge_intermediate">Intermediate</span></li>
+                            <li><span class="skill-name">SQL</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="skill-category-card reveal-up">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-globe skill-category-icon"></i>
+                            <h3 data-i18n="skills_cat_web">Web Development</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Laravel</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">RESTful APIs</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">React 18</span><span class="skill-badge bg-gray"
+                                    data-i18n="badge_intermediate">Intermediate</span></li>
+                            <li><span class="skill-name">Bootstrap</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">HTML5 & CSS3</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Desktop & Databases -->
+                    <div class="skill-category-card reveal-up">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-desktop skill-category-icon"></i>
+                            <h3 data-i18n="skills_cat_desktop">Desktop & DBs</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Windows Forms</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">.NET Framework</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">SQL Server</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">MySQL</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">SQLite</span><span class="skill-badge bg-gray"
+                                    data-i18n="badge_intermediate">Intermediate</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Software Engineering -->
+                    <div class="skill-category-card reveal-up">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-diagram-project skill-category-icon"></i>
+                            <h3 data-i18n="skills_cat_engineering">Software Engineering</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">SOLID Principles</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_core">Core</span></li>
+                            <li><span class="skill-name">OOP Design</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_core">Core</span></li>
+                            <li><span class="skill-name">Design Patterns</span><span class="skill-badge bg-gray"
+                                    data-i18n="badge_core">Core</span></li>
+                            <li><span class="skill-name">System Analysis</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_core">Core</span></li>
+                            <li><span class="skill-name">Data Structures</span><span class="skill-badge bg-gray"
+                                    data-i18n="badge_foundational">Foundational</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Analytics -->
+                    <div class="skill-category-card reveal-up">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-screwdriver-wrench skill-category-icon"></i>
+                            <h3 data-i18n="skills_cat_tools">Tools & Analytics</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Git & GitHub</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">Postman</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">VS & VS Code</span><span class="skill-badge bg-accent"
+                                    data-i18n="badge_advanced">Advanced</span></li>
+                            <li><span class="skill-name">Pandas & NumPy</span><span class="skill-badge bg-gray"
+                                    data-i18n="badge_intermediate">Intermediate</span></li>
+                            <li><span class="skill-name">Power BI</span><span class="skill-badge bg-gray"
+                                    data-i18n="badge_intermediate">Intermediate</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section class="experience-section id-offset" id="experience">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-subtitle" data-i18n="experience_subtitle">Career Journey</span>
+                    <h2 class="section-title" data-i18n="experience_title">Work Experience</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date" data-i18n="exp_date1">Current</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="role-title" data-i18n="exp_role1">Founder & Software Developer</h3>
+                                <span class="company-name text-accent"><i class="fa-solid fa-briefcase"></i> <span
+                                        data-i18n="exp_company1">ProTech</span></span>
+                            </div>
+                            <p class="timeline-summary" data-i18n="exp_summary1">
+                                Launched and structured ProTech to build tailored desktop solutions and integrated
+                                enterprise applications for regional businesses and administration.
+                            </p>
+                            <ul class="experience-bullets">
+                                <li data-i18n="exp_b1_1">Architected and developed complete desktop ERP suites, customer
+                                    relationship systems, and accounting workflows using C#, .NET Framework, Windows
+                                    Forms, and SQL Server.</li>
+                                <li data-i18n="exp_b1_2">Guided the complete application lifecycle: from scoping
+                                    operations and entity diagram design to final system integration, client training,
+                                    and database tuning.</li>
+                                <li data-i18n="exp_b1_3">Integrated modules for advanced reporting, automated invoices
+                                    (QuestPDF), and real-time WhatsApp API updates for client status notifications.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">C#</span>
+                                <span class="tag">.NET</span>
+                                <span class="tag">SQL Server</span>
+                                <span class="tag">QuestPDF</span>
+                                <span class="tag" data-i18n="tag_erp">ERP Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date" data-i18n="exp_date2">Freelance</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="role-title" data-i18n="exp_role2">Systems Analyst & Software Designer</h3>
+                                <span class="company-name text-accent"><i class="fa-solid fa-briefcase"></i> <span
+                                        data-i18n="exp_company2">INFORAM</span></span>
+                            </div>
+                            <p class="timeline-summary" data-i18n="exp_summary2">
+                                Provided system planning, conceptual data models, and workflow mapping services to
+                                optimize software development requirements.
+                            </p>
+                            <ul class="experience-bullets">
+                                <li data-i18n="exp_b2_1">Conducted deep business process analysis and mapped relational
+                                    schemas to match software design specifications.</li>
+                                <li data-i18n="exp_b2_2">Created structural documentation, UML diagrams,
+                                    entity-relationship models, and system validation workflows.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag" data-i18n="tag_sys_analysis">System Analysis</span>
+                                <span class="tag" data-i18n="tag_db_design">Database Design</span>
+                                <span class="tag">UML</span>
+                                <span class="tag" data-i18n="tag_architecture">Architecture</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 3 -->
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date" data-i18n="exp_date3">Contract</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="role-title" data-i18n="exp_role3">Junior Web Developer</h3>
+                                <span class="company-name text-accent"><i class="fa-solid fa-briefcase"></i> <span
+                                        data-i18n="exp_company3">Unicom Company (Remote)</span></span>
+                            </div>
+                            <p class="timeline-summary" data-i18n="exp_summary3">
+                                Assisted in responsive layout implementations and modular interface components.
+                            </p>
+                            <ul class="experience-bullets">
+                                <li data-i18n="exp_b3_1">Developed cross-browser compatible layouts and user panels
+                                    using JavaScript, CSS3, and Bootstrap.</li>
+                                <li data-i18n="exp_b3_2">Collaborated closely with system designers to convert
+                                    wireframes into functional, clean front-end code.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Bootstrap</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="projects-section id-offset" id="projects">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-subtitle" data-i18n="projects_subtitle">My Portfolio</span>
+                    <h2 class="section-title" data-i18n="projects_title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- SPOTLIGHT AI PROJECT -->
+                <div class="project-spotlight reveal-up" id="project-spotlight-drowsiness">
+                    <div class="spotlight-tag" data-i18n="proj_spotlight_tag">
+                        <i class="fa-solid fa-star"></i> Featured AI Project
+                    </div>
+                    <div class="spotlight-grid">
+                        <div class="spotlight-info">
+                            <h3 class="spotlight-title" data-i18n="proj_spotlight_title">AI-Based Driver Drowsiness
+                                Detection System</h3>
+                            <p class="spotlight-desc" data-i18n="proj_spotlight_desc">
+                                A real-time safety automation application that processes live driver webcam streams to
+                                detect early signs of fatigue and alert the driver. Built to reduce transport accidents,
+                                the system tracks facial coordinates and calculates eye closure rates in real time.
+                            </p>
+                            <div class="spotlight-media-highlight">
+                                <i class="fa-solid fa-tv text-accent"></i>
+                                <span data-i18n="proj_spotlight_media">Featured in a television interview as an
+                                    innovative AI road safety solution.</span>
+                            </div>
+                            <ul class="spotlight-features">
+                                <li data-i18n="proj_spotlight_f1"><i class="fa-solid fa-check text-accent"></i>
+                                    Real-time eye coordinates mapping via MediaPipe.</li>
+                                <li data-i18n="proj_spotlight_f2"><i class="fa-solid fa-check text-accent"></i> Fatigue
+                                    threshold verification algorithms via OpenCV.</li>
+                                <li data-i18n="proj_spotlight_f3"><i class="fa-solid fa-check text-accent"></i> Audible
+                                    sound alarms (Pygame) and structured Tkinter configuration panel.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">OpenCV</span>
+                                <span class="tag">MediaPipe</span>
+                                <span class="tag">Tkinter</span>
+                                <span class="tag">Pygame</span>
+                            </div>
+                        </div>
+                        <div class="spotlight-visual">
+                            <!-- Terminal Window (Background Layer) -->
+                            <div class="terminal-mock">
+                                <div class="terminal-header-bar">
+                                    <span class="term-dot close"></span>
+                                    <span class="term-dot minimize"></span>
+                                    <span class="term-dot expand"></span>
+                                    <span class="term-title">drowsiness_detector.py</span>
+                                </div>
+                                <div class="terminal-body font-code">
+                                    <p class="term-line"><span class="term-keyword">import</span> cv2</p>
+                                    <p class="term-line"><span class="term-keyword">import</span> mediapipe <span
+                                            class="term-keyword">as</span> mp</p>
+                                    <p class="term-line"><span class="term-comment"># Init FaceMesh</span></p>
+                                    <p class="term-line">mp_face_mesh = mp.solutions.face_mesh</p>
+                                    <p class="term-line">ear = calc_ear(landmarks)</p>
+                                    <p class="term-line"><span class="term-keyword">if</span> ear &lt; EAR_LIMIT:</p>
+                                    <p class="term-line-indent">sleep_frames += 1</p>
+                                    <p class="term-line-indent"><span class="term-keyword">if</span> sleep_frames &gt;=
+                                        30:</p>
+                                    <p class="term-line-indent-2"><span class="term-function">trigger_alarm()</span></p>
+                                    <p class="term-line-indent-2"><span class="term-string">"ALERT: DROWSY"</span></p>
+                                    <div class="terminal-cursor"></div>
+                                </div>
+                            </div>
+
+                            <!-- Mobile Phone Mockup (Foreground Layer) -->
+                            <div class="phone-mock">
+                                <div class="phone-notch">
+                                    <div class="phone-speaker"></div>
+                                    <div class="phone-camera"></div>
+                                </div>
+                                <div class="phone-screen">
+                                    <!-- App Screen Header -->
+                                    <div class="phone-app-header">
+                                        <span class="phone-app-title">ProTech EyeSpy</span>
+                                        <span class="phone-status-dot pulse"></span>
+                                    </div>
+
+                                    <!-- Camera Stream SVG Simulation -->
+                                    <div class="phone-camera-feed">
+                                        <svg class="phone-feed-svg" viewBox="0 0 200 260"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <!-- Dark Background -->
+                                            <rect width="200" height="260" fill="#07070a" />
+
+                                            <!-- Grid -->
+                                            <line x1="0" y1="86" x2="200" y2="86" stroke="rgba(255,255,255,0.04)"
+                                                stroke-width="0.5" stroke-dasharray="2 2" />
+                                            <line x1="0" y1="173" x2="200" y2="173" stroke="rgba(255,255,255,0.04)"
+                                                stroke-width="0.5" stroke-dasharray="2 2" />
+                                            <line x1="66" y1="0" x2="66" y2="260" stroke="rgba(255,255,255,0.04)"
+                                                stroke-width="0.5" stroke-dasharray="2 2" />
+                                            <line x1="133" y1="0" x2="133" y2="260" stroke="rgba(255,255,255,0.04)"
+                                                stroke-width="0.5" stroke-dasharray="2 2" />
+
+                                            <!-- Face Outline (Stylized) -->
+                                            <path
+                                                d="M 60 90 Q 50 120 70 170 Q 100 200 130 170 Q 150 120 140 90 Q 100 80 60 90"
+                                                fill="none" stroke="rgba(224, 62, 62, 0.25)" stroke-width="1.5"
+                                                stroke-dasharray="3 3" class="pulse-path" />
+
+                                            <!-- Left Eye Mesh -->
+                                            <path d="M 75 120 Q 82 113 90 120 Q 82 127 75 120 Z" fill="none"
+                                                stroke="#e03e3e" stroke-width="1" class="eye-alert" />
+                                            <circle cx="82.5" cy="120" r="1.5" fill="#ff5252" class="eye-dot-alert" />
+
+                                            <!-- Right Eye Mesh -->
+                                            <path d="M 110 120 Q 118 113 125 120 Q 118 127 110 120 Z" fill="none"
+                                                stroke="#e03e3e" stroke-width="1" class="eye-alert" />
+                                            <circle cx="117.5" cy="120" r="1.5" fill="#ff5252" class="eye-dot-alert" />
+
+                                            <!-- Nose & Mouth -->
+                                            <path d="M 100 125 L 97 145 L 103 145 Z" fill="none"
+                                                stroke="rgba(224, 62, 62, 0.4)" stroke-width="0.75" />
+                                            <path d="M 85 160 Q 100 175 115 160 Q 100 165 85 160" fill="none"
+                                                stroke="#e03e3e" stroke-width="1" class="mouth-alert" />
+
+                                            <!-- Bounding Box -->
+                                            <rect x="45" y="75" width="110" height="120" rx="6" fill="none"
+                                                stroke="#e03e3e" stroke-width="1.5" stroke-dasharray="4 4"
+                                                class="bounding-box-alert" />
+                                            <!-- Target corners -->
+                                            <path d="M 40 85 L 40 70 L 55 70" fill="none" stroke="#ff5252"
+                                                stroke-width="1.5" />
+                                            <path d="M 160 85 L 160 70 L 145 70" fill="none" stroke="#ff5252"
+                                                stroke-width="1.5" />
+                                            <path d="M 40 180 L 40 195 L 55 195" fill="none" stroke="#ff5252"
+                                                stroke-width="1.5" />
+                                            <path d="M 160 180 L 160 195 L 145 195" fill="none" stroke="#ff5252"
+                                                stroke-width="1.5" />
+
+                                            <!-- Scanning Line -->
+                                            <line x1="35" y1="60" x2="165" y2="60" stroke="#ff5252" stroke-width="1.5"
+                                                opacity="0.8" class="scan-line" />
+
+                                            <!-- HUD Info -->
+                                            <text x="10" y="20" fill="rgba(255,255,255,0.7)" font-family="monospace"
+                                                font-size="7" font-weight="bold">CAM 01: LIVE</text>
+                                            <text x="10" y="30" fill="#ff5252" font-family="monospace" font-size="7"
+                                                font-weight="bold" class="blink-text">FATIGUE ALERT</text>
+
+                                            <text x="150" y="20" fill="rgba(255,255,255,0.5)" font-family="monospace"
+                                                font-size="7">FPS: 30.0</text>
+                                            <text x="150" y="30" fill="rgba(255,255,255,0.5)" font-family="monospace"
+                                                font-size="7">EAR: 0.14</text>
+
+                                            <!-- Warning Badge -->
+                                            <g class="warning-badge" transform="translate(35, 215)">
+                                                <rect width="130" height="22" rx="4" fill="rgba(224, 62, 62, 0.9)" />
+                                                <text x="65" y="14" fill="#ffffff" font-family="sans-serif"
+                                                    font-size="7.5" font-weight="bold" text-anchor="middle">⚠️
+                                                    DROWSINESS DETECTED</text>
+                                            </g>
+                                        </svg>
+                                    </div>
+
+                                    <!-- App Metrics Footer -->
+                                    <div class="phone-app-stats font-code">
+                                        <div class="stat-row">
+                                            <span class="stat-name">Eye Ratio:</span>
+                                            <span class="stat-val danger">0.14</span>
+                                        </div>
+                                        <div class="stat-bar-container">
+                                            <div class="stat-bar danger"></div>
+                                        </div>
+                                        <div class="stat-row">
+                                            <span class="stat-name">Speaker:</span>
+                                            <span class="stat-val danger">ON (105dB)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OTHER PROJECTS GRID -->
+                <div class="projects-grid">
+                    <!-- Project 1: Business Master ERP -->
+                    <div class="project-card reveal-up">
+                        <div class="project-card-header">
+                            <div class="project-type"><i class="fa-solid fa-industry"></i> <span
+                                    data-i18n="proj1_type">Enterprise Software</span></div>
+                            <h3 class="project-card-title" data-i18n="proj1_title">Business Master ERP</h3>
+                        </div>
+                        <p class="project-card-desc" data-i18n="proj1_desc">
+                            A complete enterprise resources planning solution for managing business logistics. Built to
+                            automate tracking and administrative reports for scaling businesses.
+                        </p>
+                        <div class="project-features-list">
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span
+                                    data-i18n="proj1_f1">Inventory & Sales</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj1_f2">Purchase
+                                    Ledger</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj1_f3">Chart of
+                                    Accounts</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj1_f4">QuestPDF
+                                    Invoices</span></span>
+                        </div>
+                        <div class="project-card-footer">
+                            <div class="project-tags">
+                                <span class="tag">C#</span>
+                                <span class="tag">WinForms</span>
+                                <span class="tag">SQL Server</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Technical Support System -->
+                    <div class="project-card reveal-up">
+                        <div class="project-card-header">
+                            <div class="project-type"><i class="fa-solid fa-screwdriver-wrench"></i> <span
+                                    data-i18n="proj2_type">Management Tool</span></div>
+                            <h3 class="project-card-title" data-i18n="proj2_title">Technical Support Suite</h3>
+                        </div>
+                        <p class="project-card-desc" data-i18n="proj2_desc">
+                            A tracking database system built for electronic repair facilities. Handles device repair
+                            lifecycles, and automatically updates clients on job status.
+                        </p>
+                        <div class="project-features-list">
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj2_f1">Device
+                                    Repair Queue</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj2_f2">WhatsApp
+                                    Updates</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj2_f3">Delivery
+                                    Records</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj2_f4">Customer
+                                    History</span></span>
+                        </div>
+                        <div class="project-card-footer">
+                            <div class="project-tags">
+                                <span class="tag">C#</span>
+                                <span class="tag">WinForms</span>
+                                <span class="tag">SQL Server</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Government Portal & API -->
+                    <div class="project-card reveal-up">
+                        <div class="project-card-header">
+                            <div class="project-type"><i class="fa-solid fa-shield-halved"></i> <span
+                                    data-i18n="proj3_type">Web Portal & API</span></div>
+                            <h3 class="project-card-title" data-i18n="proj3_title">Gov Portal & API</h3>
+                        </div>
+                        <p class="project-card-desc" data-i18n="proj3_desc">
+                            Administrative back-office portal supporting government structures, complete with secure
+                            databases and uniform JSON response APIs.
+                        </p>
+                        <div class="project-features-list">
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span
+                                    data-i18n="proj3_f1">Role-Based Access</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj3_f2">Standard
+                                    REST API</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj3_f3">MySQL
+                                    Database</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj3_f4">CRUD
+                                    Operations</span></span>
+                        </div>
+                        <div class="project-card-footer">
+                            <div class="project-tags">
+                                <span class="tag">Laravel</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">REST API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Atmaen Vehicle Platform -->
+                    <div class="project-card reveal-up">
+                        <div class="project-card-header">
+                            <div class="project-type"><i class="fa-solid fa-car"></i> <span
+                                    data-i18n="proj4_type">Verification Platform</span></div>
+                            <h3 class="project-card-title" data-i18n="proj4_title">Atmaen Platform</h3>
+                        </div>
+                        <p class="project-card-desc" data-i18n="proj4_desc">
+                            A robust validation database enabling clients to retrieve comprehensive vehicle histories of
+                            import cars by scanning or inputting VIN codes.
+                        </p>
+                        <div class="project-features-list">
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj4_f1">Korean
+                                    Car Records</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj4_f2">VIN
+                                    verification</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj4_f3">Tailwind
+                                    CSS</span></span>
+                            <span><i class="fa-solid fa-circle-dot text-accent"></i> <span data-i18n="proj4_f4">Framer
+                                    Motion</span></span>
+                        </div>
+                        <div class="project-card-footer">
+                            <div class="project-tags">
+                                <span class="tag">React 18</span>
+                                <span class="tag">Vite</span>
+                                <span class="tag">Laravel</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section class="certificates-section id-offset" id="certificates">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-subtitle" data-i18n="certs_subtitle">My Credentials</span>
+                    <h2 class="section-title" data-i18n="certs_title">Certifications</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="certificates-grid">
+                    <!-- Certificate 1 -->
+                    <div class="cert-card reveal-up">
+                        <div class="cert-icon-container">
+                            <svg class="svg-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="8" r="7"></circle>
+                                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                            </svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title" data-i18n="cert1_title">Digital Creativity in Artificial Intelligence
+                            </h3>
+                            <span class="cert-issuer">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="14" height="14" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="3" y1="22" x2="21" y2="22"></line>
+                                    <line x1="6" y1="18" x2="6" y2="11"></line>
+                                    <line x1="10" y1="18" x2="10" y2="11"></line>
+                                    <line x1="14" y1="18" x2="14" y2="11"></line>
+                                    <line x1="18" y1="18" x2="18" y2="11"></line>
+                                    <path d="M12 2L2 7h20L12 2zM4 18h16"></path>
+                                </svg>
+                                <span data-i18n="cert1_issuer">Professional Diploma</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="cert-card reveal-up">
+                        <div class="cert-icon-container">
+                            <svg class="svg-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="M12 8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"></path>
+                            </svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title" data-i18n="cert2_title">Certified Ethical Hacker (CEH)</h3>
+                            <span class="cert-issuer">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="14" height="14" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="3" y1="22" x2="21" y2="22"></line>
+                                    <line x1="6" y1="18" x2="6" y2="11"></line>
+                                    <line x1="10" y1="18" x2="10" y2="11"></line>
+                                    <line x1="14" y1="18" x2="14" y2="11"></line>
+                                    <line x1="18" y1="18" x2="18" y2="11"></line>
+                                    <path d="M12 2L2 7h20L12 2zM4 18h16"></path>
+                                </svg>
+                                <span data-i18n="cert2_issuer">Cybersecurity Diploma</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="cert-card reveal-up">
+                        <div class="cert-icon-container">
+                            <svg class="svg-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="4 17 10 11 4 5"></polyline>
+                                <line x1="12" y1="19" x2="20" y2="19"></line>
+                            </svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title" data-i18n="cert3_title">Linux Operating System Course</h3>
+                            <span class="cert-issuer">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="14" height="14" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="9" y1="9" x2="15" y2="9"></line>
+                                    <line x1="9" y1="13" x2="15" y2="13"></line>
+                                    <line x1="9" y1="17" x2="13" y2="17"></line>
+                                </svg>
+                                <span data-i18n="cert3_issuer">Technical Training</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4 -->
+                    <div class="cert-card reveal-up">
+                        <div class="cert-icon-container">
+                            <svg class="svg-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <polyline points="9 15 11 17 15 13"></polyline>
+                            </svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title" data-i18n="cert4_title">ICDL Certification</h3>
+                            <span class="cert-issuer">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="14" height="14" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="9" y1="9" x2="15" y2="9"></line>
+                                    <line x1="9" y1="13" x2="15" y2="13"></line>
+                                    <line x1="9" y1="17" x2="13" y2="17"></line>
+                                </svg>
+                                <span data-i18n="cert4_issuer">Core Computing Skills</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section id-offset" id="contact">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-subtitle" data-i18n="contact_subtitle">Let's Connect</span>
+                    <h2 class="section-title" data-i18n="contact_title">Get In Touch</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <!-- Contact Information -->
+                    <div class="contact-info-block reveal-left">
+                        <h3 class="contact-title" data-i18n="contact_info_heading">Let's build something <span
+                                class="text-accent">exceptional</span></h3>
+                        <p class="contact-desc" data-i18n="contact_info_desc">
+                            Whether you need a custom ERP suite, system mapping, a RESTful API, or custom desktop tools,
+                            feel free to reach out. I am open to developer job opportunities and contract integrations.
+                        </p>
+
+                        <div class="contact-list">
+                            <div class="contact-list-item">
+                                <div class="contact-icon">
+                                    <svg class="svg-icon" viewBox="0 0 24 24" width="20" height="20"
+                                        stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                        </path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-details">
+                                    <span class="label" data-i18n="contact_label_email">Email Me</span>
+                                    <a href="mailto:abdullahnabil7800@gmail.com"
+                                        class="value link">abdullahnabil7800@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-list-item">
+                                <div class="contact-icon">
+                                    <svg class="svg-icon" viewBox="0 0 24 24" width="20" height="20"
+                                        stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-details">
+                                    <span class="label" data-i18n="contact_label_phone">Call Me</span>
+                                    <a href="tel:+967780045468" class="value link">+967
+                                        780045468</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-list-item">
+                                <div class="contact-icon">
+                                    <svg class="svg-icon" viewBox="0 0 24 24" width="20" height="20"
+                                        stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-details">
+                                    <span class="label" data-i18n="contact_label_loc">Location</span>
+                                    <span class="value" data-i18n="detail_loc_val">Aden, Yemen</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials-footer">
+                            <a href="https://github.com/abdullahNabilSalem" target="_blank" aria-label="GitHub Profile"
+                                id="contact-github-link">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg> GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/abdullah-nabil-salem-94a9a5372/" target="_blank"
+                                aria-label="LinkedIn Profile" id="contact-linkedin-link">
+                                <svg class="svg-icon" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor"
+                                    stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg> LinkedIn
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-block reveal-right">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name" data-i18n="form_label_name">Name</label>
+                                    <input type="text" id="form-name" class="form-control"
+                                        data-i18n-placeholder="form_placeholder_name" placeholder="Your Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email" data-i18n="form_label_email">Email</label>
+                                    <input type="email" id="form-email" class="form-control"
+                                        data-i18n-placeholder="form_placeholder_email"
+                                        placeholder="your.email@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject" data-i18n="form_label_subject">Subject</label>
+                                <input type="text" id="form-subject" class="form-control"
+                                    data-i18n-placeholder="form_placeholder_subject" placeholder="Project Discussion"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message" data-i18n="form_label_message">Message</label>
+                                <textarea id="form-message" class="form-control" rows="5"
+                                    data-i18n-placeholder="form_placeholder_message"
+                                    placeholder="Write your message here..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                                <span class="btn-text" data-i18n="form_submit_btn">Send Message</span>
+                                <i class="fa-solid fa-paper-plane btn-icon"></i>
+                            </button>
+
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">A.Nabil</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <p class="footer-copy">
+                &copy; 2026 <span data-i18n="footer_copy">Abdullah Nabil Salem. All rights reserved.</span> <br>
+                <span data-i18n="footer_signature">Built for professional-grade reliability and performance.</span>
+            </p>
+
+            <div class="footer-socials">
+                <a href="https://github.com/abdullahNabilSalem" target="_blank" aria-label="GitHub"
+                    id="footer-github-link"><svg class="svg-icon" viewBox="0 0 24 24" width="18" height="18"
+                        stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                        </path>
+                    </svg></a>
+                <a href="https://www.linkedin.com/in/abdullah-nabil-salem-94a9a5372/" target="_blank"
+                    aria-label="LinkedIn" id="footer-linkedin-link"><svg class="svg-icon" viewBox="0 0 24 24" width="18"
+                        height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
